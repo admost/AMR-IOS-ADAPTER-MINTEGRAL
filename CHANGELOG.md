@@ -3,6 +3,12 @@
 Changelog for AMRAdapterMintegral. 
 Mintegral [changelog](http://cdn-adn.rayjump.com/cdn-adn/v2/markdown_v2/index.html?file=sdk-m_sdk-ios&lang=en#changelog)
 
+## [8.0.8] - 2026-03-19
+### Updated
+- Official release for MintegralAdSDK 8.0.8
+- SPM support added.
+- Min iOS version 13.0
+
 ## [8.0.7.0] - 2025-02-07
 ### Updated
 - Offical release for Mintegral 8.0.7
