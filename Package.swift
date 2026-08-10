@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.84"),
-        .package(url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git", exact: "8.1.5")
+        .package(url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git", exact: "8.1.6")
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterMintegralLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-MINTEGRAL/releases/download/8.1.5/AMRAdapterMintegral.xcframework.zip",
-            checksum: "8bd2268b4a40e0811ec80b68df541ece2fc71c19cf86b3acbaa5b89b0fa70182"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-MINTEGRAL/releases/download/8.1.6/AMRAdapterMintegral.xcframework.zip",
+            checksum: "655e538c70ee502e708b6706ccfbfe3b90371b5a51ef4e217b26536785006912"
         )
     ]
 )

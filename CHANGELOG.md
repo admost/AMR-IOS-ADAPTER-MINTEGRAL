@@ -3,6 +3,11 @@
 Changelog for AMRAdapterMintegral. 
 Mintegral [changelog](http://cdn-adn.rayjump.com/cdn-adn/v2/markdown_v2/index.html?file=sdk-m_sdk-ios&lang=en#changelog)
 
+## [8.1.6] - 2026-08-10
+### Updated
+- Official release for MintegralAdSDK 8.1.6
+- Migrated initialization to `initializeWithAppID:ApiKey:completionHandler`; init failures are now reported instead of always succeeding
+
 ## [8.1.5] - 2026-06-24
 ### Updated
 - Official release for MintegralAdSDK 8.1.5
