@@ -3,6 +3,10 @@
 Changelog for AMRAdapterMintegral. 
 Mintegral [changelog](http://cdn-adn.rayjump.com/cdn-adn/v2/markdown_v2/index.html?file=sdk-m_sdk-ios&lang=en#changelog)
 
+## [8.1.8] - 2026-10-23
+### Updated
+- Official release for MintegralAdSDK 8.1.8, MintegralAdSDK/BidSplashAd 8.1.8
+
 ## [8.1.7] - 2026-10-02
 ### Updated
 - Official release for MintegralAdSDK 8.1.7, MintegralAdSDK/BidSplashAd 8.1.7
