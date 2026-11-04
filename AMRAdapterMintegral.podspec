@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'AMRAdapterMintegral'
-  s.version          = '8.1.8'
+  s.version          = '8.1.9'
   s.license          = { :type => 'Copyright', :text => <<-LICENSE
 														Copyright 2016
 														Admost Mediation Limited.
@@ -26,7 +26,7 @@ Pod::Spec.new do |s|
     'VALID_ARCHS[sdk=iphonesimulator*]' => 'x86_64 arm64'
   }
   s.dependency 'AMRSDK', '~> 1.5.84'
-  s.dependency 'MintegralAdSDK', '8.1.8'
-  s.dependency 'MintegralAdSDK/BidSplashAd', '8.1.8'
+  s.dependency 'MintegralAdSDK', '8.1.9'
+  s.dependency 'MintegralAdSDK/BidSplashAd', '8.1.9'
 
 end
