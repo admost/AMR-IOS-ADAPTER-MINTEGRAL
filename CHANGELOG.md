@@ -3,6 +3,10 @@
 Changelog for AMRAdapterMintegral. 
 Mintegral [changelog](http://cdn-adn.rayjump.com/cdn-adn/v2/markdown_v2/index.html?file=sdk-m_sdk-ios&lang=en#changelog)
 
+## [8.2.0] - 2026-12-18
+### Updated
+- Official release for MintegralAdSDK 8.2.0 (Swift Package Manager only; MintegralAdSDK 8.2.0 is not on CocoaPods)
+
 ## [8.1.9] - 2026-11-04
 ### Updated
 - Official release for MintegralAdSDK 8.1.9, MintegralAdSDK/BidSplashAd 8.1.9
